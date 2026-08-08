@@ -41,6 +41,15 @@ Private House Code 是一个适合**全局加载**的日常编码 Skill，根据
 - 身份认证、权限、密钥和账户恢复等真实安全边界
 - 其他巨型架构和公有项目
 
+## Related Work / 相关项目
+
+经社区成员提醒，我们对 [Ponytail](https://github.com/DietrichGebert/ponytail) 这个“约束 AI 过度工程”问题域中的重要先行项目，和我们的Skill相似度、差异进行深入复核。两者共享 YAGNI、优先复用现有能力、避免无需求抽象并保留真实安全边界等工程原则，但目标和机制不同：  
+Ponytail 以“需求必要性 → 复用 → 标准库 → 平台原生能力 → 已有依赖 → 最小实现”的方案选择梯子为核心；  
+Private House Code 则以“每一层复杂度必须由当前需求、现有契约、已观察故障或可信风险付费”为核心，重点约束 GPT-5.6 Sol/Codex 的 fallback、双路径、重复事实源、状态机、过度搜索/测试/哈希和多轮停止行为。Private House Code 为独立开发项目，未复用 Ponytail 的文本或规则结构。  
+两个项目的目标和思路并不完全一致，欢迎对项目重叠度进行公开审阅。
+
+详细对比见根目录的查重报告。
+
 ## English Description
 
 **Private House Code is a global coding Skill for keeping AI-generated code complete, maintainable, and proportionate to the real task.**
@@ -202,11 +211,6 @@ The package is authored as a Codex-style Agent Skill. Its principles are languag
 
 V1.0 is frozen in a separate private archive as the original production-used baseline. V2.0 was an intermediate test candidate. After smoke testing identified two wording issues, the Skill was adjusted and re-tested as v2.5. This repository contains the public v2.5 release; the V1.0 baseline remains separate to avoid accidental duplicate loading.
 
-## Related Work / 相关项目
-
-本项目发布后，经社区成员提醒，我们了解到 [Ponytail](https://github.com/DietrichGebert/ponytail) 也是“约束 AI 过度工程”问题域中的重要先行项目。两者共享 YAGNI、优先复用现有能力、避免无需求抽象并保留真实安全边界等工程原则，但目标和机制不同：Ponytail 以“需求必要性 → 复用 → 标准库 → 平台原生能力 → 已有依赖 → 最小实现”的方案选择梯子为核心；Private House Code 则以“每一层复杂度必须由当前需求、现有契约、已观察故障或可信风险付费”为核心，重点约束 GPT-5.6 Sol/Codex 的 fallback、双路径、重复事实源、状态机、过度搜索/测试/哈希和多轮停止行为。Private House Code 为独立开发项目，未复用 Ponytail 的文本或规则结构。两个项目的目标和思路并不完全一致，欢迎对项目重叠度进行公开审阅。
-
-详细对比见：[《Private House Code 与 Ponytail：相似度与差异分析》](与Ponytail的相似度与差异分析.md)。
 
 ## License and attribution / 许可与署名
 
