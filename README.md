@@ -1,10 +1,29 @@
-# Private House Code/私宅级代码约束
+<p align="center">
+  <img src="assets/private-house-code-hero.png" alt="Private House Code — Write the feature. Do not build a bank around it." width="100%">
+</p>
 
-> **Write the feature. Do not build a bank around it.**
->
-> **写一个功能就写功能，不要在它外面修一座银行金库。**
+<h1 align="center">Private House Code v2.5｜私宅级代码约束</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21836206.svg)](https://doi.org/10.5281/zenodo.21836206)
+<p align="center">
+  <strong>Write the feature. Do not build a bank around it.</strong><br>
+  <strong>写一个功能就写功能，不要在它外面修一座银行金库。</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/release-v2.5-5965F3?style=flat-square" alt="Release v2.5">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-F57C00?style=flat-square" alt="CC BY-NC-SA 4.0"></a>
+  <img src="https://img.shields.io/badge/Codex-Skill-111827?style=flat-square&logo=openai&logoColor=white" alt="Codex Skill">
+  <img src="https://img.shields.io/badge/evaluation-reproducible-0F766E?style=flat-square" alt="Reproducible evaluation">
+  <a href="https://doi.org/10.5281/zenodo.21836206"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.21836206.svg" alt="DOI 10.5281/zenodo.21836206"></a>
+</p>
+
+<p align="center">
+  <a href="SKILL.md">SKILL.md</a> ·
+  <a href="测试记录（供复现）/">中文测试记录</a> ·
+  <a href="English%20Test%20Records%20and%20Test%20Cases/">English evaluation</a> ·
+  <a href="与Ponytail的查重报告.md">Ponytail 查重报告</a> ·
+  <a href="https://doi.org/10.5281/zenodo.21836206">Zenodo archive</a>
+</p>
 
 ## 中文说明
 Private House Code 是一个适合**全局加载**的日常编码 Skill，根据实测，装skill后的费用总消耗比原装codex低约 47.9%（数据见报告）。  
