@@ -34,6 +34,9 @@
 
 Added a shorter [GPT-6 Astra adaptation](gpt-6-astra/). It has not undergone Astra behavioral testing or paired evaluation; existing v2.5 results apply to GPT-5.6 Sol High. Install one variant at a time. The sections below describe the original v2.5 release.
 
+
+## v2.5更新
+
 Private House Code 是一个适合**全局加载**的日常编码 Skill，根据实测，装skill后的费用总消耗比原装codex低约 47.9%（数据见报告）。  
 **写这玩意最初时间是7月20号，我实在是受不了5.6烧额度了，1步10哈希，一轮50测试，真是受不了那个fallback**  
 所以写完自用了半个月，效果很好，遂公开。
