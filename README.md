@@ -18,12 +18,21 @@
 </p>
 
 <p align="center">
-  <a href="SKILL.md">SKILL.md</a> ·
+  <a href="SKILL.md">v2.5 SKILL.md</a> ·
+  <a href="gpt-6-astra/">GPT-6 Astra 适配版</a> ·
   <a href="测试记录（供复现）/">中文测试记录</a> ·
   <a href="English%20Test%20Records%20and%20Test%20Cases/">English evaluation</a> ·
   <a href="与Ponytail的查重报告.md">Ponytail 查重报告</a> ·
   <a href="https://doi.org/10.5281/zenodo.21836206">Zenodo archive</a>
 </p>
+
+## 2026-09-07 更新：GPT-6 Astra 适配版
+
+新增 [`gpt-6-astra/SKILL.md`](gpt-6-astra/SKILL.md)：更短、更直接地表达私宅级要求，减少冗余设计、测试、哈希和审批步骤，同时完整完成任务并保留真实边界。
+
+**本次为提示词适配更新，尚未进行 Astra 行为测试或对照评测。** 下文 v2.5 的测试结果和费用数据仍属于 GPT-5.6 Sol High，不能外推到 Astra。两版二选一安装，详见[适配说明](gpt-6-astra/README.md)。
+
+Added a shorter [GPT-6 Astra adaptation](gpt-6-astra/). It has not undergone Astra behavioral testing or paired evaluation; existing v2.5 results apply to GPT-5.6 Sol High. Install one variant at a time. The sections below describe the original v2.5 release.
 
 Private House Code 是一个适合**全局加载**的日常编码 Skill，根据实测，装skill后的费用总消耗比原装codex低约 47.9%（数据见报告）。  
 **写这玩意最初时间是7月20号，我实在是受不了5.6烧额度了，1步10哈希，一轮50测试，真是受不了那个fallback**  
@@ -191,6 +200,9 @@ More boundary cases live in [`calibration-examples.md`](English%20Test%20Records
 private-house-code-v2.5/
 ├── SKILL.md
 ├── README.md
+├── gpt-6-astra/
+│   ├── SKILL.md
+│   └── README.md
 ├── CITATION.cff
 ├── LICENSE
 ├── 安装skill的全局配套.md
@@ -213,7 +225,7 @@ private-house-code-v2.5/
     └── 4.png
 ```
 
-The repository root is the released Skill directory. Install or copy it into the global Skill location supported by your current Codex surface, then reload that surface. See [`安装skill的全局配套.md`](安装skill的全局配套.md) for the companion global-install notes.
+For v2.5, install the root `SKILL.md` together with `English Test Records and Test Cases/references/`. For GPT-6 Astra, install only `gpt-6-astra/SKILL.md`. Use the `private-house-code` skill directory in the location supported by your current Codex surface, then reload that surface. Choose one variant; avoid copying this entire repository into a skill discovery directory, which may expose both versions. See [`安装skill的全局配套.md`](安装skill的全局配套.md) for the companion global-install notes.
 
 Codex installation paths and host behavior can vary by surface and build, so this README does not claim one universal filesystem path.
 
